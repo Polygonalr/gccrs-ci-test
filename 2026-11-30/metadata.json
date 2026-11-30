@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-30",
+  "gccrs_commit": "6a45b39d3",
+  "gccrs_ref": "master",
+  "core_errors_file": "core_errors.txt",
+  "kernel_errors_file": "kernel_errors.txt"
+}
